@@ -9,8 +9,6 @@ DATA DIVISION.
        01 display-pay pic $$$,$$9.99.
        01 error-flag pic X value 'N'.
 
-
-
 PROCEDURE DIVISION.
        move 99 to hours-worked.
        compute Gross-pay = hours-worked * hourly-rate
