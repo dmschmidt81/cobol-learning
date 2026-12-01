@@ -11,7 +11,6 @@ DATA DIVISION.
 
 
 
-
 PROCEDURE DIVISION.
        move 99 to hours-worked.
        compute Gross-pay = hours-worked * hourly-rate
